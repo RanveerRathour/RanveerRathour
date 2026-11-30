@@ -9,10 +9,10 @@
 
 ---
 
-I build production Flutter apps for Android and iOS. Over 3+ years I've shipped apps for on-demand marketplaces, fintech and consumer AI. I usually own a feature from start to finish: architecture, state management, payments, real-time messaging, performance work and store releases.
+I build production Flutter apps for Android and iOS. Over the past 3+ years I've shipped apps for on-demand marketplaces, fintech and consumer AI. I usually own a feature from start to finish: architecture, state management, payments, real-time messaging, performance work and store releases.
 
-- 🛠️ Most recently the core Flutter engineer on **FlickeZ**, a home-services marketplace that serves **India and Australia from one codebase**. The app is 70K lines of Dart with 42 screens, and I shipped 12 production releases of it.
-- ⚡ Brought app start time down to **921 ms** and cut release APK size by **45%**
+- 🛠️ Currently a core Flutter engineer on **FlickeZ**, a home-services marketplace that serves **India and Australia from one codebase**. The app is 70K lines of Dart with 42+ screens, and I've shipped 12 production releases of it.
+- ⚡ Cut P90 app startup to **489 ms on Android** and **275 ms on iOS** (down 70% and 83%), and release APK size by **45%**
 - 💳 Integrated **Stripe** (PaymentSheet, SetupIntent, CustomerSheet), **Razorpay** and **Apple Pay / Google Pay**
 - 🔐 Built **AES-256 encrypted** networking and **Socket.IO** real-time chat
 - 🤖 Experimenting with **on-device LLMs in Flutter** (Gemma 3n via MediaPipe)
@@ -30,7 +30,7 @@ I build production Flutter apps for Android and iOS. Over 3+ years I've shipped 
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
 </p>
 
-**Architecture & State Management:** Clean Architecture · MVVM · Repository pattern · Riverpod · BloC · MobX · GetIt · GoRouter / AutoRoute · build_runner / json_serializable
+**Architecture & State Management:** Clean Architecture · MVVM · Repository pattern · Riverpod · BLoC · MobX · GetIt · GoRouter / AutoRoute · build_runner / json_serializable
 
 **Backend & Real-time:** REST · Dio · WebSocket / Socket.IO · Firebase Cloud Messaging · deep links
 
@@ -59,13 +59,14 @@ I build production Flutter apps for Android and iOS. Over 3+ years I've shipped 
 | [**Provider Matching & Telemetry Engine**](https://github.com/RanveerRathour/Interview-Task) | Ranks service providers for a booking and filters jitter out of a GPS stream. The engines are pure Dart, with 81 unit & widget tests plus integration tests. | Flutter · Riverpod · GoRouter · Hive · Geolocator |
 | [**Flight Booking App**](https://github.com/RanveerRathour/FlightDemo) | Flight search, results and details with sort/filter, shimmer loading states, dark mode and saved recent searches. | Flutter · Riverpod · GoRouter · Dio · Clean Architecture |
 | [**Live Streaming POC**](https://github.com/RanveerRathour/Live-Streaming-POC) | Real-time host and audience live streaming, with RTMP configuration and permission handling. | Flutter · Agora RTC · Riverpod |
-| [**Weather App**](https://github.com/RanveerRathour/Weather-app) | Weather forecasts with air-quality details, multi-location search, unit settings and localisation. | Flutter · BloC · Hive · Firebase · Lottie |
+| [**Weather App**](https://github.com/RanveerRathour/Weather-app) | Weather forecasts with air-quality details, multi-location search, unit settings and localisation. | Flutter · BLoC · Hive · Firebase · Lottie |
 | [**Article App**](https://github.com/RanveerRathour/flutter_article_app) | Article feed with search, a detail view and favourites that persist between sessions. | Flutter · Riverpod · json_serializable |
 
 ## 💼 Experience
 
-- **Flutter Developer (SDE), Quantalynk Technologies**, Jun 2025 – Jun 2026: FlickeZ (a home-services marketplace for India & Australia) and Platypus (a dog-walking platform with two apps)
-- **Flutter Developer (SDE), Mobylo AI LLP**, Oct 2023 – May 2025: MentorHer (a mentorship platform) and an AI image-editing app
+- **Flutter Developer, Flickez Corporation**, Jan 2026 – Present: FlickeZ and FlickeZ Partner (a home-services marketplace for India & Australia)
+- **Flutter Developer, Quantalynk Technologies**, Jun 2025 – Jan 2026: Platypus (a dog-walking platform with two apps)
+- **Flutter Developer, Mobylo AI LLP**, Oct 2023 – May 2025: MentorHer (a mentorship platform) and an AI image-editing app
 - **Flutter Developer Intern, Equirus Wealth**, Apr 2023 – Sep 2023: a wealth-management app for HNIs, including KYC and biometric authentication
 
 ---
