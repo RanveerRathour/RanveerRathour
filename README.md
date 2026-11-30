@@ -51,17 +51,6 @@ I build production Flutter apps for Android and iOS. Over the past 3+ years I've
 
 **Quality & Delivery:** Unit, widget & integration tests · static analysis · CI/CD · Play Console & App Store Connect releases
 
-## 🚀 Featured Projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| [**Mind Duel**](https://github.com/RanveerRathour/mind_duel) | AI word-guessing game that runs **Google Gemma 3n on-device**. The AI's riddles get harder over 10 levels. | Flutter · Riverpod 3 · MediaPipe LLM · platform channels |
-| [**Provider Matching & Telemetry Engine**](https://github.com/RanveerRathour/Interview-Task) | Ranks service providers for a booking and filters jitter out of a GPS stream. The engines are pure Dart, with 81 unit & widget tests plus integration tests. | Flutter · Riverpod · GoRouter · Hive · Geolocator |
-| [**Flight Booking App**](https://github.com/RanveerRathour/FlightDemo) | Flight search, results and details with sort/filter, shimmer loading states, dark mode and saved recent searches. | Flutter · Riverpod · GoRouter · Dio · Clean Architecture |
-| [**Live Streaming POC**](https://github.com/RanveerRathour/Live-Streaming-POC) | Real-time host and audience live streaming, with RTMP configuration and permission handling. | Flutter · Agora RTC · Riverpod |
-| [**Weather App**](https://github.com/RanveerRathour/Weather-app) | Weather forecasts with air-quality details, multi-location search, unit settings and localisation. | Flutter · BLoC · Hive · Firebase · Lottie |
-| [**Article App**](https://github.com/RanveerRathour/flutter_article_app) | Article feed with search, a detail view and favourites that persist between sessions. | Flutter · Riverpod · json_serializable |
-
 ## 💼 Experience
 
 - **Flutter Developer, Flickez Corporation**, Jan 2026 – Present: FlickeZ and FlickeZ Partner (a home-services marketplace for India & Australia)
