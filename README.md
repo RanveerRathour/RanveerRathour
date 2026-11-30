@@ -44,7 +44,6 @@ I build production Flutter apps for Android and iOS. Over the past 3+ years I've
   <img src="https://img.shields.io/badge/Google%20Maps-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white">
   <img src="https://img.shields.io/badge/AWS%20S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white">
   <img src="https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white">
-  <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white">
 </p>
 
 **Data & Security:** Hive · SQLite · SharedPreferences · Flutter Secure Storage · offline caching · AES-256 CBC · KYC flows
